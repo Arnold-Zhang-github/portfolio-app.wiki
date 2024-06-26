@@ -1,0 +1,3 @@
+# Welcome to the portfolio-app wiki
+
+Welcome to the Wiki for my portfolio website! This site is a showcase of my professional work, skills, and projects. Here, you can explore detailed descriptions of my completed projects, learn about the technologies and tools I use, and find instructions on how to set up and run the site locally. Whether you're a potential employer, collaborator, or just someone interested in my work, this Wiki provides all the information you need to understand and navigate my portfolio. If you have any questions or need further information, feel free to reach out via the contact details provided.
